@@ -7,6 +7,4 @@ Both lists might be incomplete or not up to date. This is a tool for us to work 
 
 If you encounter a bug, please file an issue.
 
-For other questions or feedback please use the contact address on https://dmpwerkzeug.github.io.
-
-Don't hesitate to contact us.
+For other questions or feedback please use the contact address on https://dmpwerkzeug.github.io. Don't hesitate to contact us!
