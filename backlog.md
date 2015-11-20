@@ -1,6 +1,6 @@
 We are currently working on:
 
-## Accounts
+### Accounts
 
 * Users can register.
 * Users can recover forgotten passwords.
