@@ -7,4 +7,4 @@ We are currently working on:
 * Users can change passwords.
 * Users can update their own profiles.
 
-This list will change over time. See the history for older states.
+This list will change over time. See the page history for older revisions.
