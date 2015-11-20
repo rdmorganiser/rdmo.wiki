@@ -1,4 +1,4 @@
-We have already implemented:
+We have already implemented the following features:
 
 ### Infrastructure
 
